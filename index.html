@@ -5,8 +5,8 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Co(r)existir 2027 — Sol da Meia-noite | Tamandaré Tintas</title>
   <meta name="description" content="Explore as 21 cores e as 5 paletas do estudo Suvinil Co(r)existir 2027 e a cor do ano Sol da Meia-noite (P091 / 6612-R48B). Curadoria Tamandaré Tintas.">
-  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-  <link rel="apple-touch-icon" href="assets/favicon.svg">
+  <link rel="icon" type="image/png" href="assets/favicon.png">
+  <link rel="apple-touch-icon" href="assets/favicon.png">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Co(r)existir 2027 — Sol da Meia-noite | Tamandaré Tintas">
   <meta property="og:description" content="Explore as 21 cores e as 5 paletas do estudo Suvinil Co(r)existir 2027 e a cor do ano Sol da Meia-noite. Curadoria Tamandaré Tintas.">
@@ -3840,6 +3840,7 @@
     target = e.target.closest('[data-set-store]');
     if (target) {
       state.preferredStoreId = target.getAttribute('data-set-store');
+      saveProjectState();
       renderStores();
       renderSimulator();
       populateDrawerStoreSelect();
